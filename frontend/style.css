@@ -1,0 +1,37 @@
+body {
+    background: #f4f6f8;
+    font-family: Arial;
+}
+
+.chat-container {
+    width: 400px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#chatBox {
+    height: 300px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.bot {
+    color: blue;
+    margin: 5px 0;
+}
+
+.user {
+    color: green;
+    text-align: right;
+    margin: 5px 0;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    width: 45%;
+}
